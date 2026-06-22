@@ -1,0 +1,6 @@
+@NameSaverApi_HostAddress = http://localhost:5162
+
+GET {{NameSaverApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
